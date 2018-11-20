@@ -6,7 +6,7 @@ The EAS provider is known to work with the following EAS providers:
 * Sync+ (Deutsche Telekom)
 * Strato Webmail Premium
 * Amazon WorkMail using ActiveSync v2.5
-* mailbox.org
+* mailbox.org (use dav.mailbox.org !)
 
 Furthermore, it is known to work with the following server systems:
 * Microsoft Exchange [_if supporting Exchange ActiveSync (EAS), and not only Exchange WebServices (EWS)_]
