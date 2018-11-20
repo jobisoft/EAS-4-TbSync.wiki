@@ -4,6 +4,8 @@ General
 - [Compatibility list](Compatibility-list)
 
 Troubleshooting
-- [Adding multiple accounts from the same server](Adding-multiple-accounts-from-the-same-server)
+- [What about email support via EAS?](What-about-email-support-via-EAS%3F)
+- [What about access to shared calendars via EAS?](What-about-access-to-shared-calendars-via-EAS%3F)
+- [What if TbSync is blocked by my server?](What-if-TbSync-is-blocked-by-my-server%3F)
 
 &#x21E6; [go back to the TbSync wiki](https://github.com/jobisoft/TbSync/wiki)
