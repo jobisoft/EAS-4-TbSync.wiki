@@ -1,5 +1,5 @@
 General
-- [About](https://github.com/jobisoft/DAV-4-TbSync/wiki/About:-Provider-for-CalDAV-&-CardDAV)
+- [About](About:-Provider-for-Exchange-ActiveSync)
 - [Download & Install](Download-&-install-instructions)
 - [Compatibility list](Compatibility-list)
 
