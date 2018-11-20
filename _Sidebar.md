@@ -4,7 +4,7 @@ General
 - [Compatibility list](Compatibility-list)
 
 Troubleshooting
-- [General]()
+- [General troubleshooting](General-troubleshooting)
 - [What about email support via EAS?](What-about-email-support-via-EAS%3F)
 - [What about access to shared calendars via EAS?](What-about-access-to-shared-calendars-via-EAS%3F)
 - [What if TbSync is blocked by my server?](What-if-TbSync-is-blocked-by-my-server%3F)
