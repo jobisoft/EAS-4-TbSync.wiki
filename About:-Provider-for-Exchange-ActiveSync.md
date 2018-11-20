@@ -1,0 +1,1 @@
+This provider Add-On adds Exchange ActiveSync synchronization capabilities to TbSync.
