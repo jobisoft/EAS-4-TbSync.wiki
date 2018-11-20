@@ -1,4 +1,4 @@
-There is actually no need to download this provider Add-On manually, except if you want to use beta or older versions. TbSync will automatically guide you to the most recent official version of this Add-On, if you want to add an Exchange Active Sync account.
+There is actually no need to download this provider Add-On manually, except if you want to use beta or older versions. TbSync will automatically guide you to the most recent official version of this Add-On, if you want to add an Exchange ActiveSync account.
 
 ![](https://raw.githubusercontent.com/jobisoft/EAS-4-TbSync/master/screenshots/install.png)
 
