@@ -4,4 +4,4 @@ TbSync will automatically guide you to the most recent official version of this 
 
 ![](https://raw.githubusercontent.com/jobisoft/EAS-4-TbSync/master/screenshots/install.png)
 
-If you decide to install the beta release, Thunderbird will automatically update the Add-On to each new beta release available. If a new official stable release is available, Thunderbird will switch back to the stable release channel.
+If you decide to install the beta release, Thunderbird will automatically update the add-on to each new beta release available. If a new official stable release is available, Thunderbird will switch back to the stable release channel.
