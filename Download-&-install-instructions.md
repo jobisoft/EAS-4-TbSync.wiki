@@ -1,4 +1,4 @@
-There is actually no need to download this provider add-on manually, except if you want to use a [beta release](https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel) or [older versions](https://addons.thunderbird.net/addon/eas-4-tbsync/versions/). 
+There is actually no need to download this provider add-on manually, except if you want to use the [beta release](https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel) or [older versions](https://addons.thunderbird.net/addon/eas-4-tbsync/versions/). 
 
 TbSync will automatically guide you to the most recent official version of this add-on, when adding the very first Exchange ActiveSync account.
 
