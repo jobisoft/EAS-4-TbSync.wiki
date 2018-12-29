@@ -1,7 +1,7 @@
 General
 - [About](https://github.com/jobisoft/EAS-4-TbSync/wiki/About:-Provider-for-Exchange-ActiveSync)
 - [Download & Install](Download-&-install-instructions)
-- [Compatibility list](Compatibility-list)
+- [Compatibility list](Compatibility-list-(EAS))
 
 Troubleshooting
 - [General troubleshooting](General-troubleshooting)
