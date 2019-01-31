@@ -3,5 +3,3 @@ There is actually no need to download this provider add-on manually, except if y
 TbSync will automatically guide you to the most recent official version of this add-on, when adding the very first Exchange ActiveSync account.
 
 ![](https://raw.githubusercontent.com/jobisoft/EAS-4-TbSync/master/screenshots/install.png)
-
-If you decide to install the beta release, Thunderbird will automatically update the add-on to each new beta release available. If a new official stable release is available, Thunderbird will switch back to the stable release channel.
