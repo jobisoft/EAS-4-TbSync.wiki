@@ -10,33 +10,21 @@ Horde ignores the 2nd and 3rd email. At least the Groupware 5.2.22 edition. Also
 
 Outlook.com does not sync contact categories. There is nothing I can do about that.
 
-### Warning - For the case you clone your Thunderbird profiles
-People working on several machines tend to clone their profile.
+### Synchronization issues due to cloned Thunderbird profiles
 
-This results in having the same ActiveSync device ID which causes problems for synchronization.
+People working on several machines tend to clone their profile. This results in having the same ActiveSync Device ID which causes errors during synchronization. Check your [ActiveSync Device ID](https://user-images.githubusercontent.com/5830621/146350592-1d4a0646-8ba6-4557-9e2c-45a97f98a613.png) on all your Thunderbird installations to see if that might be the reason for your synchronization issues.
 
-Here is where you can see your [ActiveSync ID](https://user-images.githubusercontent.com/5830621/146350592-1d4a0646-8ba6-4557-9e2c-45a97f98a613.png)
+The Device ID is used to minimize network traffic and to submit only the changes since the last synchronization (the server always knows the state of your local calendar and address book). This will of course not work if two different systems use the same Device ID.
 
+If you already have a cloned profile, do the following to resolve the situation: 
 
-The differences of you calendar, present in your local copy of Thunderbird, with the one present in the server is calculated in the server according to the ActiveSync ID.
+* open the account administration tab of TbSync
+* delete your Exchange ActiveSync account
+* create it again
+* verify that your ID is different
 
-When you use the same ID in different instances the server thinks that is talking always with the same instance and will only transmit the last modifications (since the last sync) that could be not enough to put up-to-date you calendar (which was not sync in a while...) breaking the consistency and creating an error.
+Issues describing such synchronization errors:
 
-If you already have a cloned profile 
-
-go the account administration tab of TbSync
-
-delete your Exchange ActiveSync account
-
-create it again
-
-additionally you can verify that you ID is different
-
-
-
-Examples of the problem
-
-[issues 147](https://github.com/jobisoft/EAS-4-TbSync/issues/147)
-
-[issues 158](https://github.com/jobisoft/EAS-4-TbSync/issues/158)
+* [issues 147](https://github.com/jobisoft/EAS-4-TbSync/issues/147)
+* [issues 158](https://github.com/jobisoft/EAS-4-TbSync/issues/158)
 
