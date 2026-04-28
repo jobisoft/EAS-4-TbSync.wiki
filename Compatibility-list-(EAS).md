@@ -2,7 +2,6 @@ The EAS provider is known to work with the following EAS providers:
 * Amazon WorkMail using ActiveSync v2.5
 * Freenet Sync
 * Hotmail
-* mailbox.org (use dav.mailbox.org !)
 * [mailfence.com](https://www.mailfence.com)
 * Office 365
 * Outlook.com
